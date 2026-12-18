@@ -385,7 +385,7 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### Who receives the alerts?
 
-The owner of the account, by email.
+The owner of the account, by email. Each alert email costs 60 credits on the free plan, 20 with credit packs, 10 on Starter, 3 on Pro, 1 on Business, 10 on a lifetime tier; without enough credits, the alert isn't sent. On the free plan, alerts email for the first 5 products with an alert set; a plan or a credit pack alerts on every product.
 
 ### How do I remove a target price?
 
