@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.asin.dev"><img src="images/banner.png" alt="Amazon Price Alerts API by Asin" width="100%"></a>
+  <a href="https://www.asin.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=amazon-price-alerts-api"><img src="images/banner.png" alt="Amazon Price Alerts API by Asin" width="100%"></a>
 </p>
 
 # Amazon Price Alerts API
 
-[![Get API key](https://img.shields.io/badge/Asin-Get%20an%20API%20key-111827)](https://www.asin.dev/signup) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.asin.dev/docs) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Get API key](https://img.shields.io/badge/Asin-Get%20an%20API%20key-111827)](https://www.asin.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=amazon-price-alerts-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.asin.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=amazon-price-alerts-api) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **Asin Amazon Price Alerts API** adds a product with a target price and changes its alerts later. Asin emails the account owner when the price drops, reaches the target or the product is back in stock.
 
@@ -33,7 +33,7 @@ Use it to add price alerts to your own product, for buying decisions or to watch
 
 ## How it works
 
-1. **[Create an Asin account](https://www.asin.dev/signup)** and copy your API key from [your account](https://www.asin.dev/app#api).
+1. **[Create an Asin account](https://www.asin.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=amazon-price-alerts-api)** and copy your API key from [your account](https://www.asin.dev/app?utm_source=github&utm_medium=referral&utm_campaign=amazon-price-alerts-api#api).
 2. **Call `https://www.asin.dev/api/v1`** with the header `Authorization: Bearer YOUR_API_KEY`.
 3. **Use the result** in your app, or let Asin email you when a price moves.
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 Adds an ASIN, an Amazon link or a short link (amzn.to, a.co…) to your watchlist. The first check runs in the background within seconds (checking is true until then): poll GET /products/{id}, or send wait: true to get the answer once it's done (up to 45 seconds). Each price check of a tracked product costs 1 credit; a product checked daily uses about 30 credits a month. Each alert email costs 60 credits on the free plan, 20 with credit packs, 10 on Starter, 3 on Pro, 1 on Business, 10 on a lifetime tier; without enough credits, the alert isn't sent. Without credits the product is added and its first check waits. What Amazon answers shows on the product (last_error), never as an error here. Adding a product you already track returns it unchanged, with status 200.
 
-`POST https://www.asin.dev/api/v1/products` · **1 credit per price check** · [API reference](https://www.asin.dev/docs)
+`POST https://www.asin.dev/api/v1/products` · **1 credit per price check** · [API reference](https://www.asin.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=amazon-price-alerts-api)
 
 ### Request parameters
 
@@ -198,7 +198,7 @@ Example response from the API reference, abridged.
 
 Target price, drop alerts, check interval, or pause. Send only what changes. On the free plan, alerts (price drop, back in stock, target price) email for the first 5 products added among the active ones with an alert set; the others stay tracked, without emails (alerts_paused: true), until one of those has its alert turned off or is paused. A plan or a credit pack alerts on every product. alert_on_drop and target_price can be set on any product either way.
 
-`PATCH https://www.asin.dev/api/v1/products/{id}` · **No credit** · [API reference](https://www.asin.dev/docs)
+`PATCH https://www.asin.dev/api/v1/products/{id}` · **No credit** · [API reference](https://www.asin.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=amazon-price-alerts-api)
 
 ### Request parameters
 
@@ -377,11 +377,11 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### How do I authenticate?
 
-[Create an Asin account](https://www.asin.dev/signup), copy your API key from [your account](https://www.asin.dev/app#api) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://www.asin.dev/api/v1`. Keys start with `asin_`.
+[Create an Asin account](https://www.asin.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=amazon-price-alerts-api), copy your API key from [your account](https://www.asin.dev/app?utm_source=github&utm_medium=referral&utm_campaign=amazon-price-alerts-api#api) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://www.asin.dev/api/v1`. Keys start with `asin_`.
 
 ### How much does it cost?
 
-`POST /products`: 1 credit per price check, `PATCH /products/{id}`: No credit. Asin is free for 50 products; a product checked daily uses about 30 credits a month and failed checks are refunded. See [Asin pricing](https://www.asin.dev/pricing).
+`POST /products`: 1 credit per price check, `PATCH /products/{id}`: No credit. Asin is free for 50 products; a product checked daily uses about 30 credits a month and failed checks are refunded. See [Asin pricing](https://www.asin.dev/pricing?utm_source=github&utm_medium=referral&utm_campaign=amazon-price-alerts-api).
 
 ### Who receives the alerts?
 
@@ -429,19 +429,19 @@ Use Asin from your own language with a typed client:
 
 ## Support
 
-- 📚 Read the [API reference](https://www.asin.dev/docs).
+- 📚 Read the [API reference](https://www.asin.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=amazon-price-alerts-api).
 - ✉️ Write to [contact@asin.dev](mailto:contact@asin.dev).
-- 🔑 [Get your API key](https://www.asin.dev/signup).
+- 🔑 [Get your API key](https://www.asin.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=amazon-price-alerts-api).
 
 ---
 
 <p align="center">
-  <a href="https://www.asin.dev">
+  <a href="https://www.asin.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=amazon-price-alerts-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="Asin" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.asin.dev">Asin</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://www.asin.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=amazon-price-alerts-api">Asin</a>. Examples are released under the MIT license.</sub>
 </p>
